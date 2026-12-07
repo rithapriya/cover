@@ -32,6 +32,7 @@ Insert the images in their appropriate places.
 Publish the website in the LocalHost.
 
 ## PROGRAM:
+```
 <!doctype html>
 <html lang="en">
 <head>
@@ -197,6 +198,8 @@ Publish the website in the LocalHost.
   </main>
 </body>
 </html>
+```
+
 
 
 ## OUTPUT:
